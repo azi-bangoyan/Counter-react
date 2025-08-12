@@ -1,38 +1,141 @@
-.App {
+.app-container {
+  font-family: 'Montserrat', sans-serif;
+  background-color: #5a3405;  
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #4a3b2d;  
+}
+
+.counter-box {
+  text-align: center;
+  background-color: #f4e7d5;
+  padding: 1.875rem;
+  border-radius: .9375rem;
+  box-shadow: 0 .375rem 1.125rem rgba(0, 0, 0, 0.1); 
+  width: 25rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.counter-box:hover {
+  transform: translateY(-0.3125rem);  
+  box-shadow: 0 .5rem 1.5rem rgba(0, 0, 0, 0.2); 
+}
+
+.counter-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #4a3b2d;  
+  margin-bottom: 1.25rem;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.counter-value {
+  font-size: 3.125rem;
+  font-weight: 700;
+  color: #6b4f3c;  
+  margin-bottom: 1.875rem;
+  width: 18.75rem;
+}
+
+.counter-buttons {
+  display: flex;
+  flex-direction: row;
+  gap: .9375rem;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.button {
+  padding: .875rem 1.375rem;
+  font-size: 1.125rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 3.125rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+  width: 10rem;
+  display: inline-block;
+  background-image: linear-gradient(to right, #b08a4d, #ad8b5f); 
+  color: white;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.button:disabled {
+  background-color: #d3d3d3;  
+  cursor: not-allowed;        
+  opacity: 0.6;             
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+
+.button:hover {
+  transform: scale(1.05); 
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, 0.1); 
+}
+
+.button:active {
+  transform: scale(0.98); 
+  box-shadow: 0 .125rem .5rem rgba(0, 0, 0, 0.2);  
+}
+
+
+.increase {
+  background-image: linear-gradient(to right, #674309, #ad8b5f);  
+}
+
+.reset {
+  background-image: linear-gradient(to right, #664318, #69461b); 
+}
+
+.decrease {
+  background-image: linear-gradient(to right, #7c5c3d, #9d7151);  
+}
+
+/* Specific Hover Effects for Each Button */
+.increase:hover {
+  background-image: linear-gradient(to right, #ad8b5f, #b08a4d);  
+}
+
+.reset:hover {
+  background-image: linear-gradient(to right, #c08948, #d29b56);  
+}
+
+.decrease:hover {
+  background-image: linear-gradient(to right, #9d7151, #7c5c3d);  
+}
+
+  .button {
+    font-size: 1rem;
+    width: 8.75rem;
   }
-}
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+  .counter-title {
+    font-size: 1.5rem;
+  }
+
+  .counter-value {
+    font-size: 2.625rem;
+  }
+
+
+.increase,
+.decrease {
+  width: 3.125rem;
+  height: 3.125rem;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  align-items: center;
+  display: flex;
+  border-radius: 50%;
 }
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.reset {
+  width: 5rem;
+  height: 3.125rem;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 1.5625rem;
 }
